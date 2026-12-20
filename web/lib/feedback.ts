@@ -1,3 +1,4 @@
+
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -26,17 +27,26 @@ export async function getFeedback(): Promise<Feedback[]> {
 export async function addFeedback(
   name: string,
   message: string
-): Promise<void> {
+): Promise<Feedback> {
   const all = await getFeedback();
 
-  all.push({
-    id: Date.now(),
+  const maxId = all.reduce(
+    (max, item) => Math.max(max, item.id),
+    0
+  );
+
+  const newFeedback: Feedback = {
+    id: Math.max(Date.now(), maxId + 1),
     name,
-    message,
-  });
+    message
+  };
+
+  all.push(newFeedback);
 
   await writeFile(
     file,
     JSON.stringify(all, null, 2)
   );
+
+  return newFeedback;
 }
