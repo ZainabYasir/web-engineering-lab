@@ -43,7 +43,7 @@ export default function RootLayout({
                 </Link>
               </li>
               <li><Link href="/register" className="nav-link">Register</Link></li>
-              <li><Link href="/login" className="nav-link">Log in</Link></li>
+              <li><Link href="/account" className="nav-link">My account</Link></li>
             </ul>
           </nav>
         </header>

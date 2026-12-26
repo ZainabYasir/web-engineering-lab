@@ -67,7 +67,7 @@ ChatGPT
 
 ### AI Assistance
 
-AI assistance was used to design the users and sessions tables, create and apply their migration, implement salted scrypt password hashing, add registration and login Server Actions, protect `/account`, set and revoke session cookies, write the JWT demonstration, and draft the Session or JWT comparison and review answers.
+AI assistance was used to align the users and sessions tables with the lab manual, create and apply their migration, implement salted scrypt password hashing, add registration and login Server Actions, protect `/account`, set and revoke session cookies, write the password and JWT demonstrations, and draft the Session or JWT and OAuth/passkey answers.
 
 ### Work Reviewed
 
@@ -79,4 +79,4 @@ No AI-generated suggestions were intentionally rejected.
 
 ### Final Verification
 
-The Lab 10 migration was applied. `web/scripts/auth-check.mts` checks the password hash and session revocation behavior, and `web/scripts/jwt.mts` demonstrates valid and tampered token verification. Results are recorded in `web/DB-NOTES.md`.
+The Lab 10 migrations were applied. `web/scripts/hash.mts` demonstrates unique salted hashes and password verification; `web/scripts/show-users.mts` inspects saved hashes; `web/scripts/auth-check.mts` checks password storage and session revocation; and `web/scripts/jwt.mts` demonstrates readable claims, a forged role, and expiry. Notes and answers are recorded in `AUTH-NOTES.md` and `web/DB-NOTES.md`.
