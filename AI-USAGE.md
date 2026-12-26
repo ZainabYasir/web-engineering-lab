@@ -58,3 +58,25 @@ No AI-generated suggestions were intentionally rejected.
 ### Final Verification
 
 The migration and TypeScript demonstration scripts ran; their observed results are recorded in `web/DB-NOTES.md`.
+
+## Web Engineering Lab 10
+
+### AI Tool Used
+
+ChatGPT
+
+### AI Assistance
+
+AI assistance was used to design the users and sessions tables, create and apply their migration, implement salted scrypt password hashing, add registration and login Server Actions, protect `/account`, set and revoke session cookies, write the JWT demonstration, and draft the Session or JWT comparison and review answers.
+
+### Work Reviewed
+
+I reviewed that password plaintext is not stored, passwords are verified against scrypt hashes, session tokens are stored as SHA-256 digests, expired sessions are rejected, cookie flags are set, and logout removes the server-side session.
+
+### Rejected Suggestions
+
+No AI-generated suggestions were intentionally rejected.
+
+### Final Verification
+
+The Lab 10 migration was applied. `web/scripts/auth-check.mts` checks the password hash and session revocation behavior, and `web/scripts/jwt.mts` demonstrates valid and tampered token verification. Results are recorded in `web/DB-NOTES.md`.

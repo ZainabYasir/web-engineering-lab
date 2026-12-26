@@ -42,6 +42,8 @@ export default function RootLayout({
                   Feedback
                 </Link>
               </li>
+              <li><Link href="/register" className="nav-link">Register</Link></li>
+              <li><Link href="/login" className="nav-link">Log in</Link></li>
             </ul>
           </nav>
         </header>
